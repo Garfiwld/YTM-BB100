@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   create:
@@ -31,25 +30,15 @@ jobs:
           python create-chart.py year-end hot-100 2>&1 | tee -a run.log
           python create-chart.py year-end global-200 2>&1 | tee -a run.log
 
-      - name: Get timestamp
-        id: timestamp
-        run: echo "value=$(date +'%Y-%m-%d %H:%M:%S')" >> "$GITHUB_OUTPUT"
-
-      - name: Get run log
-        id: log
+      - name: Commit and push charts
         run: |
-          { echo "value<<LOG_EOF"; cat run.log; echo "LOG_EOF"; } >> "$GITHUB_OUTPUT"
-
-      - name: Create pull request
-        uses: peter-evans/create-pull-request@v6
-        with:
-          commit-message: |
-            Run create-chart.py on github-actions ${{ github.run_number }} ${{ steps.timestamp.outputs.value }}
-
-            ${{ steps.log.outputs.value }}
-          title: "Run create-chart.py on github-actions ${{ github.run_number }} ${{ steps.timestamp.outputs.value }}"
-          branch: github-actions/run-create-chart
-          delete-branch: true
-          add-paths: charts/
-          author: "Garfiwld <garfiwld@users.noreply.github.com>"
-          committer: "Garfiwld <garfiwld@users.noreply.github.com>"
+          git config user.name "Garfiwld"
+          git config user.email "garfiwld@users.noreply.github.com"
+          git add charts/
+          if git diff --cached --quiet; then
+            echo "No chart changes."
+            exit 0
+          fi
+          { echo "Run create-chart.py on github-actions ${{ github.run_number }} $(date +'%Y-%m-%d %H:%M:%S')"; echo; cat run.log; } > msg.txt
+          git commit -F msg.txt
+          git push
