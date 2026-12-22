@@ -1,0 +1,710 @@
+{
+  "week": "2026-W52",
+  "date": "2026-12-26",
+  "chart": "Hot 100 Songs",
+  "description": "Billboard Hot 100 Songs | Chart week: 2026-12-26",
+  "playlist_songYt": "",
+  "playlist_videoYt": "",
+  "entries": [
+    {
+      "rank": 1,
+      "song": "All I Want For Christmas Is You",
+      "artist": "Mariah Carey",
+      "songYt": "fRyhqobl0sk",
+      "videoYt": "aAkMkVFwAoo"
+    },
+    {
+      "rank": 2,
+      "song": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "songYt": "RNfL8JSw-1A",
+      "videoYt": "ZnDmmiiFSUU"
+    },
+    {
+      "rank": 3,
+      "song": "Last Christmas",
+      "artist": "Wham!",
+      "songYt": "GJvGf_ifiKw",
+      "videoYt": "E8gmARGvPlI"
+    },
+    {
+      "rank": 4,
+      "song": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "songYt": "O1x-hOOrl5E",
+      "videoYt": "TFsZy9t-qDc"
+    },
+    {
+      "rank": 5,
+      "song": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "songYt": "2TEAh5SHZGs",
+      "videoYt": "nlR0MkrRklg"
+    },
+    {
+      "rank": 6,
+      "song": "It's The Most Wonderful Time Of The Year",
+      "artist": "Andy Williams",
+      "songYt": "9JQU_3Mx6xY",
+      "videoYt": "cbZTfrhcamA"
+    },
+    {
+      "rank": 7,
+      "song": "Underneath The Tree",
+      "artist": "Kelly Clarkson",
+      "songYt": "thqw3zeTMII",
+      "videoYt": "EM2Fnp_qnE8"
+    },
+    {
+      "rank": 8,
+      "song": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "songYt": "oH4WG1x_KR8",
+      "videoYt": "DkXIJe8CaIc"
+    },
+    {
+      "rank": 9,
+      "song": "The Christmas Song (Merry Christmas To You)",
+      "artist": "Nat \"King\" Cole",
+      "songYt": "1Jp3XIqTR2w",
+      "videoYt": "wKhRnZZ0cJI"
+    },
+    {
+      "rank": 10,
+      "song": "Feliz Navidad",
+      "artist": "Jose Feliciano",
+      "songYt": "jj-oTtHTwVY",
+      "videoYt": "0UVUW11FENs"
+    },
+    {
+      "rank": 11,
+      "song": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "songYt": "tZmY4L4cfus",
+      "videoYt": "Rnil5LyK_B0"
+    },
+    {
+      "rank": 12,
+      "song": "A Holly Jolly Christmas",
+      "artist": "Burl Ives",
+      "songYt": "P_dI6fVZwd0",
+      "videoYt": "e_AMTbO50vU"
+    },
+    {
+      "rank": 13,
+      "song": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "songYt": "by-6gww-DHE",
+      "videoYt": "vf4ZXBzbAio"
+    },
+    {
+      "rank": 14,
+      "song": "It's Beginning To Look A Lot Like Christmas",
+      "artist": "Michael Buble",
+      "songYt": "EVctSiqceA0",
+      "videoYt": "0bhsXykXxfg"
+    },
+    {
+      "rank": 15,
+      "song": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "songYt": "dOLozHKy_oU",
+      "videoYt": "YiadNVhaGwk"
+    },
+    {
+      "rank": 16,
+      "song": "Jingle Bells",
+      "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
+      "songYt": "8aW5n_dV8VY",
+      "videoYt": "hLf0-lro8X8"
+    },
+    {
+      "rank": 17,
+      "song": "White Christmas (1947)",
+      "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
+      "songYt": "w7mz91nTF40",
+      "videoYt": "v5ryZdpEHqM"
+    },
+    {
+      "rank": 18,
+      "song": "Deck The Halls",
+      "artist": "Nat King Cole",
+      "songYt": "VDca6wJ26zU",
+      "videoYt": "kORRidv-p0Y"
+    },
+    {
+      "rank": 19,
+      "song": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "artist": "Gene Autry",
+      "songYt": "iPi9PSU589k",
+      "videoYt": "E_hcT51Fo-8"
+    },
+    {
+      "rank": 20,
+      "song": "It's Beginning To Look A Lot Like Christmas",
+      "artist": "Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra",
+      "songYt": "ex7A4R-_3-g",
+      "videoYt": "SnunPV-XTbA"
+    },
+    {
+      "rank": 21,
+      "song": "Santa Baby",
+      "artist": "Eartha Kitt With Henri Rene And His Orchestra",
+      "songYt": "QFx3MWkn3Zo",
+      "videoYt": "HTCFi4l3nkY"
+    },
+    {
+      "rank": 22,
+      "song": "Rudolph The Red-Nosed Reindeer",
+      "artist": "Gene Autry & The Pinafores",
+      "songYt": "xjLTDaCUYuQ",
+      "videoYt": "17vAzrb_8vM"
+    },
+    {
+      "rank": 23,
+      "song": "Blue Christmas",
+      "artist": "Elvis Presley",
+      "songYt": "NqwENLwSTWQ",
+      "videoYt": "3KK6sMo8NBY"
+    },
+    {
+      "rank": 24,
+      "song": "Santa, Can't You Hear Me",
+      "artist": "Kelly Clarkson & Ariana Grande",
+      "songYt": "6VeAkhy_9y0",
+      "videoYt": "hWDtXtYVDzQ"
+    },
+    {
+      "rank": 25,
+      "song": "Christmastime Is Here",
+      "artist": "Vince Guaraldi Trio",
+      "songYt": "grMwyDNCpyo",
+      "videoYt": "4PzetPqepXA"
+    },
+    {
+      "rank": 26,
+      "song": "Please Come Home For Christmas",
+      "artist": "Eagles",
+      "songYt": "xfGuCm74xAI",
+      "videoYt": "7Rv3wfwIVBc"
+    },
+    {
+      "rank": 27,
+      "song": "Wonderful Christmastime",
+      "artist": "Paul McCartney",
+      "songYt": "-IHP9Acxa54",
+      "videoYt": "94Ye-3C1FC8"
+    },
+    {
+      "rank": 28,
+      "song": "Mistletoe",
+      "artist": "Justin Bieber",
+      "songYt": "g-HR0e4gLzQ",
+      "videoYt": "LUjn3RpkcKY"
+    },
+    {
+      "rank": 29,
+      "song": "Happy Xmas (War Is Over)",
+      "artist": "John & Yoko/The Plastic Ono Band With The Harlem Community Choir",
+      "songYt": "s8jtfgvSCJ4",
+      "videoYt": "g_kj60DIq2M"
+    },
+    {
+      "rank": 30,
+      "song": "Boston",
+      "artist": "Stella Lefty",
+      "songYt": "OzAmRkR33eo",
+      "videoYt": "Xh0GyxWgKPs"
+    },
+    {
+      "rank": 31,
+      "song": "Little Saint Nick",
+      "artist": "The Beach Boys",
+      "songYt": "5dyXN74aZGQ",
+      "videoYt": "xp9rK8FmYog"
+    },
+    {
+      "rank": 32,
+      "song": "Holly Jolly Christmas",
+      "artist": "Michael Buble",
+      "songYt": "NOBmGcepcTI",
+      "videoYt": "FXtPpXbrNkQ"
+    },
+    {
+      "rank": 33,
+      "song": "Housewife",
+      "artist": "Tate McRae",
+      "songYt": "FXk4oLgkKL0",
+      "videoYt": "DPEodkHzH-s"
+    },
+    {
+      "rank": 34,
+      "song": "Snowman",
+      "artist": "Sia",
+      "songYt": "ZSRzCbpIxZo",
+      "videoYt": "gset79KMmt0"
+    },
+    {
+      "rank": 35,
+      "song": "Nicole Kidman",
+      "artist": "ADELA",
+      "songYt": "h-zuG75Ds-w",
+      "videoYt": "3sB4Iv_tM7U"
+    },
+    {
+      "rank": 36,
+      "song": "This Christmas",
+      "artist": "Donny Hathaway",
+      "songYt": "VcMWUArO8ak",
+      "videoYt": "PhKVSZsRxQM"
+    },
+    {
+      "rank": 37,
+      "song": "Stop The Wedding!",
+      "artist": "Ashe",
+      "songYt": "BVR3k32x9h0",
+      "videoYt": "DLV8FpyxZPQ"
+    },
+    {
+      "rank": 38,
+      "song": "You're A Mean One, Mr. Grinch",
+      "artist": "Thurl Ravenscroft",
+      "songYt": "cGSneujgGT8",
+      "videoYt": "WYRFYujZge4"
+    },
+    {
+      "rank": 39,
+      "song": "Flower In A Hurricane",
+      "artist": "Justice, Tame Impala , SZA & King Gizzard & The Lizard Wizard",
+      "songYt": "JWxoRY7AFSw",
+      "videoYt": "5dPwBWvmcbQ"
+    },
+    {
+      "rank": 40,
+      "song": "Winter Wonderland",
+      "artist": "Darlene Love",
+      "songYt": "ekFQb85OBMM",
+      "videoYt": "k1oyZQtLZ6U"
+    },
+    {
+      "rank": 41,
+      "song": "Happy Holiday / The Holiday Season",
+      "artist": "Andy Williams",
+      "songYt": "Bx2YoHZml8I",
+      "videoYt": "oZ5cmrz-mrU"
+    },
+    {
+      "rank": 42,
+      "song": "Stupid Song",
+      "artist": "Olivia Rodrigo",
+      "songYt": "P7VgXIZSN_w",
+      "videoYt": "Rt9tW3cMLhI"
+    },
+    {
+      "rank": 43,
+      "song": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John",
+      "songYt": "Ld-j7vEAOew",
+      "videoYt": "Q_yuO8UNGmY"
+    },
+    {
+      "rank": 44,
+      "song": "BbY WOW",
+      "artist": "Karol G With Judeline & rusowsky",
+      "songYt": "ljAH6jNaApU",
+      "videoYt": "fRIhCiUVaKs"
+    },
+    {
+      "rank": 45,
+      "song": "Like It's Christmas",
+      "artist": "Jonas Brothers",
+      "songYt": "2pPhuG_VJgA",
+      "videoYt": "tIyE3IrC7r0"
+    },
+    {
+      "rank": 46,
+      "song": "Baby It's Cold Outside",
+      "artist": "Dean Martin",
+      "songYt": "lnYSTnTMGQo",
+      "videoYt": "UwY0VjJUzXQ"
+    },
+    {
+      "rank": 47,
+      "song": "You Make It Feel Like Christmas",
+      "artist": "Gwen Stefani Featuring Blake Shelton",
+      "songYt": "foazQajBRIc",
+      "videoYt": "3ZT9_H4-hbM"
+    },
+    {
+      "rank": 48,
+      "song": "(There's No Place Like) Home For The Holidays (1959)",
+      "artist": "Perry Como With Mitchell Ayers And His Orchestra",
+      "songYt": "Qt5mbHEYk0k",
+      "videoYt": "NT8pIpzDX0g"
+    },
+    {
+      "rank": 49,
+      "song": "Santa Claus Is Comin' To Town",
+      "artist": "Jackson 5",
+      "songYt": "nYmPZrvThW8",
+      "videoYt": "HhiUOCo8LYQ"
+    },
+    {
+      "rank": 50,
+      "song": "Last Thing You Need",
+      "artist": "Morgan Wallen",
+      "songYt": "AORkaRqBtn4",
+      "videoYt": "9leAwpph-xs"
+    },
+    {
+      "rank": 51,
+      "song": "Vogue",
+      "artist": "Don Toliver Featuring Tame Impala & FKA Twigs",
+      "songYt": "3WRzO0nFX4A",
+      "videoYt": "1QVc2oudTYU"
+    },
+    {
+      "rank": 52,
+      "song": "Patient Zero",
+      "artist": "Taylor Swift",
+      "songYt": "V-uIp-WuD60",
+      "videoYt": "mw3kSNIxjqo"
+    },
+    {
+      "rank": 53,
+      "song": "Jaded",
+      "artist": "Koe Wetzel & Ella Langley",
+      "songYt": "qnEmwwjzAno",
+      "videoYt": "X9MDdMhcZVU"
+    },
+    {
+      "rank": 54,
+      "song": "Ain't In LA",
+      "artist": "ADELA",
+      "songYt": "nyNm-dVBMoo",
+      "videoYt": "0ijm2Xui5N8"
+    },
+    {
+      "rank": 55,
+      "song": "Babydoll",
+      "artist": "Jamie Miller",
+      "songYt": "7MAs5b7EJyc",
+      "videoYt": "HQoB61gvVOw"
+    },
+    {
+      "rank": 56,
+      "song": "Earrings",
+      "artist": "Malcolm Todd",
+      "songYt": "BI9HQCzpDgQ",
+      "videoYt": "a4tdS3IB294"
+    },
+    {
+      "rank": 57,
+      "song": "Expectations",
+      "artist": "Olivia Rodrigo Featuring Chappell Roan",
+      "songYt": "9KcnxA36s04",
+      "videoYt": "gsZauX8gwxo"
+    },
+    {
+      "rank": 58,
+      "song": "Be Her",
+      "artist": "Ella Langley",
+      "songYt": "2xklUpzCXcQ",
+      "videoYt": "Dg47eNL_Usw"
+    },
+    {
+      "rank": 59,
+      "song": "Take Me Home (4 Christmas)",
+      "artist": "Olivia Rodrigo",
+      "songYt": "z3SmefLtes4",
+      "videoYt": "uXymCnWk9LI"
+    },
+    {
+      "rank": 60,
+      "song": "Animal",
+      "artist": "KATSEYE",
+      "songYt": "vOfyxPRunFM",
+      "videoYt": "m7k9UMcHbr0"
+    },
+    {
+      "rank": 61,
+      "song": "Petal",
+      "artist": "Ariana Grande",
+      "songYt": "fuBMrVffb84",
+      "videoYt": "afSgBNwmZrQ"
+    },
+    {
+      "rank": 62,
+      "song": "Lies",
+      "artist": "Zach Bryan Featuring Lana Del Rey",
+      "songYt": "xdkr6GJrBOs",
+      "videoYt": "nhR-Ka-aKUs"
+    },
+    {
+      "rank": 63,
+      "song": "Rethink Some Things",
+      "artist": "Luke Combs",
+      "songYt": "2hUrXdyUf5k",
+      "videoYt": "_sGYTO--kS4"
+    },
+    {
+      "rank": 64,
+      "song": "Orbiter",
+      "artist": "Noah Kahan",
+      "songYt": "of6KPs4PTN0",
+      "videoYt": "OFcKm-5jSQE"
+    },
+    {
+      "rank": 65,
+      "song": "MSG",
+      "artist": "Don Toliver Featuring SZA",
+      "songYt": "Q0ZP_sL2TJI",
+      "videoYt": "DUixBc9A5QM"
+    },
+    {
+      "rank": 66,
+      "song": "Empty Words",
+      "artist": "Corey Kent",
+      "songYt": "31UwuvL9T5c",
+      "videoYt": "APVXZQ5EOvA"
+    },
+    {
+      "rank": 67,
+      "song": "So Good",
+      "artist": "Jhene Aiko Featuring Kendrick Lamar",
+      "songYt": "KFcZLiCJGyU",
+      "videoYt": "QArBw68H-_Q"
+    },
+    {
+      "rank": 68,
+      "song": "Take Me Back (Leave Me There)",
+      "artist": "Cody Johnson",
+      "songYt": "uoKgr_oYHsA",
+      "videoYt": "Dw0BMxfHNIU"
+    },
+    {
+      "rank": 69,
+      "song": "Great Expectation",
+      "artist": "Sienna Spiro",
+      "songYt": "_5-Dzam3jPU",
+      "videoYt": "B452TVVco2Q"
+    },
+    {
+      "rank": 70,
+      "song": "Loser",
+      "artist": "Tame Impala",
+      "songYt": "MX7FSAnRPug",
+      "videoYt": "s3a4OQR-10M"
+    },
+    {
+      "rank": 71,
+      "song": "Cigarette Smoke",
+      "artist": "Olivia Rodrigo",
+      "songYt": "EkslxOZ3Dc8",
+      "videoYt": "mA9HZEJfmGw"
+    },
+    {
+      "rank": 72,
+      "song": "Painted You Pretty",
+      "artist": "Hudson Westbrook",
+      "songYt": "guqBECas1Cc",
+      "videoYt": "uGZ240yJLiY"
+    },
+    {
+      "rank": 73,
+      "song": "Nothing",
+      "artist": "Steve Lacy",
+      "songYt": "vQs-U3VlD0U",
+      "videoYt": "PbD5tyvPycw"
+    },
+    {
+      "rank": 74,
+      "song": "Step Into Christmas",
+      "artist": "Elton John & CMAT",
+      "songYt": "755eNcwjpMU",
+      "videoYt": "IbRtGMm96F8"
+    },
+    {
+      "rank": 75,
+      "song": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "songYt": "fO_Z9W1OEfs",
+      "videoYt": "M4qX5wzx-wY"
+    },
+    {
+      "rank": 76,
+      "song": "Self Aware",
+      "artist": "Temper City",
+      "songYt": "R-hYM3BqTbA",
+      "videoYt": "mh4AQkw4Jjc"
+    },
+    {
+      "rank": 77,
+      "song": "miss this christmas",
+      "artist": "Olivia Rodrigo",
+      "songYt": "z3SmefLtes4",
+      "videoYt": "uXymCnWk9LI"
+    },
+    {
+      "rank": 78,
+      "song": "WTF GOIN",
+      "artist": "Belly Gang Kushington & 21 Savage",
+      "songYt": "YxyHh1llzH8",
+      "videoYt": "xxFjwI1qYmc"
+    },
+    {
+      "rank": 79,
+      "song": "Party With The Boys",
+      "artist": "Don Toliver",
+      "songYt": "W4Nkez5Caew",
+      "videoYt": "fPmllLdiZCQ"
+    },
+    {
+      "rank": 80,
+      "song": "Phone, Keys, Wallet",
+      "artist": "Lainey Wilson & John Mayer",
+      "songYt": "khQxvmRwcXY",
+      "videoYt": "yUkTWIBR1qg"
+    },
+    {
+      "rank": 81,
+      "song": "My Only Vice",
+      "artist": "Justice & The Weeknd",
+      "songYt": "Vb8V7o5TUyg",
+      "videoYt": "wiVc8uiRZH0"
+    },
+    {
+      "rank": 82,
+      "song": "The Christmas Song",
+      "artist": "Olivia Dean",
+      "songYt": "NK0Gzim_mfw",
+      "videoYt": "elD9V0Fd7gE"
+    },
+    {
+      "rank": 83,
+      "song": "Brand New Chanel$",
+      "artist": "Slayyyter",
+      "songYt": "0YBrPK7Ro_w",
+      "videoYt": "oQfWa3WQXqg"
+    },
+    {
+      "rank": 84,
+      "song": "Something To Lose",
+      "artist": "Stella Lefty With Vincent Mason",
+      "songYt": "j2H-bWXXVT8",
+      "videoYt": "HUOeUG3daIY"
+    },
+    {
+      "rank": 85,
+      "song": "Donchella",
+      "artist": "Don Toliver",
+      "songYt": "E0JaGK8KnOw",
+      "videoYt": "rYUId3ID8w4"
+    },
+    {
+      "rank": 86,
+      "song": "$100,000,000",
+      "artist": "Don Toliver",
+      "songYt": "A2vGqoSB35Q",
+      "videoYt": "ESxhOY4VCV4"
+    },
+    {
+      "rank": 87,
+      "song": "Draw You Out",
+      "artist": "Noah Kahan",
+      "songYt": "_tIrGCUMHCY",
+      "videoYt": "OSdQnT_FhAs"
+    },
+    {
+      "rank": 88,
+      "song": "Bloodstream",
+      "artist": "Alyssa Grace",
+      "songYt": "CLSuAhT71yU",
+      "videoYt": "FOJ4A4wixDg"
+    },
+    {
+      "rank": 89,
+      "song": "Centerstage",
+      "artist": "Don Toliver Featuring Roy Blair",
+      "songYt": "G5rSj3kTcoU",
+      "videoYt": "N-qwhKyLDUc"
+    },
+    {
+      "rank": 90,
+      "song": "2 Much $",
+      "artist": "Don Toliver Featuring The-Dream",
+      "songYt": "gkAjgpJi1_U",
+      "videoYt": "lI-ZakdPihk"
+    },
+    {
+      "rank": 91,
+      "song": "Cold Shoulder",
+      "artist": "Drake , Don Toliver & Yebba",
+      "songYt": "bzO58iQM19g",
+      "videoYt": "AzUzdpHSUTo"
+    },
+    {
+      "rank": 92,
+      "song": "My Moon My Man",
+      "artist": "FINNEAS",
+      "songYt": "pQ_3P-0WwvU",
+      "videoYt": "ltYq-jalYm0"
+    },
+    {
+      "rank": 93,
+      "song": "Solar Eclipse",
+      "artist": "Drake & Don Toliver",
+      "songYt": "eJFi2TK5174",
+      "videoYt": "vBk30V8AukM"
+    },
+    {
+      "rank": 94,
+      "song": "Burn This Shit Down",
+      "artist": "Travis Scott",
+      "songYt": "qaqgEjj077U",
+      "videoYt": "2sUhJahVWyQ"
+    },
+    {
+      "rank": 95,
+      "song": "Anytime Soon",
+      "artist": "Jason Aldean",
+      "songYt": "Ud5x1BV7Oio",
+      "videoYt": "55wMyVwEBKY"
+    },
+    {
+      "rank": 96,
+      "song": "Get To Drinkin'",
+      "artist": "Zach John King",
+      "songYt": "ZuLriKuV2RA",
+      "videoYt": "QKqVNr4xFPI"
+    },
+    {
+      "rank": 97,
+      "song": "Cowgirl",
+      "artist": "Shaboozey",
+      "songYt": "c4QuZZbg-Ms",
+      "videoYt": "u0g8elvennQ"
+    },
+    {
+      "rank": 98,
+      "song": "Unethical",
+      "artist": "Faouzia",
+      "songYt": "JBbSlADtG-g",
+      "videoYt": "I1zqCX3Dvxo"
+    },
+    {
+      "rank": 99,
+      "song": "Give It All",
+      "artist": "BigXthaPlug",
+      "songYt": "0lkNmRHXxvA",
+      "videoYt": "QVlxd68Wqa0"
+    },
+    {
+      "rank": 100,
+      "song": "Dance With Me",
+      "artist": "Bruno Mars",
+      "songYt": "wFfYP7CPM4c",
+      "videoYt": "1l7wbZmdtys"
+    }
+  ]
+}
